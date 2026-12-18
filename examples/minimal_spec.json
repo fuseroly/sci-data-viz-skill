@@ -1,0 +1,21 @@
+﻿{
+  "schema_version": "sci-data-viz-spec/1.0",
+  "case_id": "illustrative-synthetic-example",
+  "data": {"path": "synthetic_example.csv"},
+  "style": {"width_in": 6.6, "height_in": 4.3, "dpi": 300, "formats": ["png", "pdf", "svg"], "base_font_pt": 9},
+  "figures": [
+    {
+      "id": "fig1",
+      "output_name": "fig1_response_by_treatment",
+      "chart": "box_strip",
+      "x": "treatment",
+      "y": "response_score",
+      "hue": null,
+      "show_points": true,
+      "stats_test": "auto",
+      "title": "Response score by treatment group (illustrative synthetic data)",
+      "xlabel": "Treatment group",
+      "ylabel": "Response score (points)"
+    }
+  ]
+}

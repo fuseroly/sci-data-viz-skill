@@ -1,0 +1,150 @@
+{
+  "note": "Cosmetic label hints only. They never change values and are used only when the column fingerprint matches.",
+  "families": {
+    "concrete": {
+      "required_any": [
+        "cement",
+        "compressivestrength"
+      ],
+      "columns": {
+        "cement": {
+          "label": "Cement content",
+          "unit": "kg/m³"
+        },
+        "blastfurnaceslag": {
+          "label": "Blast-furnace slag",
+          "unit": "kg/m³"
+        },
+        "flyash": {
+          "label": "Fly ash",
+          "unit": "kg/m³"
+        },
+        "water": {
+          "label": "Water",
+          "unit": "kg/m³"
+        },
+        "superplasticizer": {
+          "label": "Superplasticizer",
+          "unit": "kg/m³"
+        },
+        "coarseaggregate": {
+          "label": "Coarse aggregate",
+          "unit": "kg/m³"
+        },
+        "fineaggregate": {
+          "label": "Fine aggregate",
+          "unit": "kg/m³"
+        },
+        "age": {
+          "label": "Age",
+          "unit": "days"
+        },
+        "compressivestrength": {
+          "label": "Compressive strength",
+          "unit": "MPa"
+        }
+      }
+    },
+    "iris": {
+      "required_any": [
+        "sepallength",
+        "petallength"
+      ],
+      "columns": {
+        "sepallength": {
+          "label": "Sepal length",
+          "unit": "cm"
+        },
+        "sepalwidth": {
+          "label": "Sepal width",
+          "unit": "cm"
+        },
+        "petallength": {
+          "label": "Petal length",
+          "unit": "cm"
+        },
+        "petalwidth": {
+          "label": "Petal width",
+          "unit": "cm"
+        },
+        "species": {
+          "label": "Species",
+          "unit": ""
+        }
+      }
+    },
+    "wine": {
+      "required_any": [
+        "flavanoids",
+        "malicacid",
+        "od280"
+      ],
+      "columns": {
+        "class": {
+          "label": "Cultivar class",
+          "unit": ""
+        },
+        "cultivar": {
+          "label": "Cultivar class",
+          "unit": ""
+        },
+        "alcohol": {
+          "label": "Alcohol",
+          "unit": ""
+        },
+        "malicacid": {
+          "label": "Malic acid",
+          "unit": ""
+        },
+        "ash": {
+          "label": "Ash",
+          "unit": ""
+        },
+        "alcalinityofash": {
+          "label": "Ash alkalinity",
+          "unit": ""
+        },
+        "magnesium": {
+          "label": "Magnesium",
+          "unit": ""
+        },
+        "totalphenols": {
+          "label": "Total phenols",
+          "unit": ""
+        },
+        "flavanoids": {
+          "label": "Flavanoids",
+          "unit": ""
+        },
+        "nonflavanoidphenols": {
+          "label": "Non-flavanoid phenols",
+          "unit": ""
+        },
+        "proanthocyanins": {
+          "label": "Proanthocyanins",
+          "unit": ""
+        },
+        "colorintensity": {
+          "label": "Color intensity",
+          "unit": ""
+        },
+        "hue": {
+          "label": "Hue",
+          "unit": ""
+        },
+        "od280od315ofdilutedwines": {
+          "label": "OD280/OD315",
+          "unit": ""
+        },
+        "od280od315": {
+          "label": "OD280/OD315",
+          "unit": ""
+        },
+        "proline": {
+          "label": "Proline",
+          "unit": ""
+        }
+      }
+    }
+  }
+}
