@@ -1,7 +1,8 @@
 # SUBMISSION — sci-data-viz（科研数据可视化 Skill）
 
 > 版本：1.0.0　类型：可加载的 Agent Skill（`SKILL.md` + 可执行 Python 工具链 + 规则/词表/最小示例，全部为 UTF-8 文本）。
-> 说明：本文件中的本地验证均使用**明确标注的合成示意数据**，不是官方固定案例、白板或正式评分；官方成绩以平台外部 Harbor verifier 为准，本文不编造任何 benchmark 分数或 GitHub 链接。
+> 说明：本文件中的本地验证均使用**明确标注的合成示意数据**，不是官方固定案例、白板或正式评分；官方成绩以平台外部 Harbor verifier 为准，本文不编造任何 benchmark 分数。
+> 公开作品仓库：<https://github.com/fuseroly/sci-data-viz-skill>（公开链接同时写入根目录 `GITHUB_URL.txt`；英文 `README.md` 开头提供 `README.zh-CN.md` 中文版链接）。
 
 ## 一、好任务：真实问题与价值
 
@@ -24,6 +25,8 @@
 | `references/` | `chart_selection.md` 选图矩阵；`stats_and_captions.md` 误差/检验/回归/图注措辞；`export_and_qa.md` 排版导出可访问性；`spec_format.md` 完整字段；`cli_and_examples.md`；`dataset_hints.json` 仅外观标签/单位提示 |
 | `examples/` | 合成示意 CSV + `minimal_spec.json` + 明确标注的示意输出说明；不是正式案例答案 |
 | `requirements.txt` | 版本下限与可选依赖说明 |
+| `README.md` / `README.zh-CN.md` | 面向 GitHub 访客与评委的英文主说明及简体中文版；包含项目定位、功能、使用、目录、竞赛亮点、本地合成验证与合规边界 |
+| `GITHUB_URL.txt` | 竞赛要求的公开作品链接，第一行为仓库根地址 |
 
 ### 2.2 关键流程
 
@@ -80,8 +83,8 @@ python /skills/weekly-skill/scripts/pubviz.py qa --output /app/output
 
 ### 3.3 外部评分与 GitHub 附加分
 
-- 官方 Harbor 分数未在本地产生，待提交后由平台给出；不虚报“超过白板”或任何具体增益百分比。
-- 未创建/未提供公开 GitHub 仓库链接，因此未放置虚假 `GITHUB_URL.txt`，自愿放弃该 5 分附加项；不影响主体提交。
+- 官方 Harbor 分数由平台外部 verifier 产生，本地不虚报“超过白板”或任何具体增益百分比。
+- GitHub 公开作品链接：<https://github.com/fuseroly/sci-data-viz-skill>。仓库已公开推送并包含完整作品；根目录 `GITHUB_URL.txt` 第一行即该链接，便于评审在未登录窗口查看。英文主 `README.md` 开头提供中文版 `README.zh-CN.md` 链接，两份说明均只陈述仓库事实与明确标注的本地合成验证。
 
 ## 四、提交包自检
 
